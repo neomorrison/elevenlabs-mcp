@@ -1,0 +1,47 @@
+# ---- Secrets ----
+.env
+.env.*
+!.env.example
+*.key
+
+# ---- Generated audio / media outputs ----
+output/
+outputs/
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.m4a
+*.pcm
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+wheels/
+*.egg
+
+# ---- uv / venv ----
+.venv/
+venv/
+env/
+uv.lock.bak
+
+# ---- Testing / tooling ----
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# ---- Editors / OS ----
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
